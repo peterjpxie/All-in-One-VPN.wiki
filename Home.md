@@ -6,7 +6,11 @@ Tested with Ubuntu 16.04 LTS on below clouds:
 AWS EC2, AWS Lightsail, DigitalOcean
 
 ## Installation
+Prerequisites: VPN applications have not been installed on the server.
 
+1. Download scripts folder to your server.
+2. Switch to root user and cd to scripts folder.
+3. sh ./installVpnAllIn1.sh
 
 ## References:
 IPSec / L2TP:  https://github.com/hwdsl2/setup-ipsec-vpn
