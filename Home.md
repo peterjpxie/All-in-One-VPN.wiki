@@ -1,5 +1,5 @@
 # All-in-One-VPN
-One script to install all VPN applications in one server: PPTP, IPSec, L2TP and OpenVPN.
+One script to install all VPN applications: PPTP, IPSec, L2TP and OpenVPN.
 
 Tested with Ubuntu 16.04 LTS on below clouds:
 
