@@ -12,6 +12,12 @@ Prerequisites: VPN applications have not been installed on the server.
 2. Switch to root user and cd to scripts folder.
 3. sh ./installVpnAllIn1.sh
 
+## Firewall Settings
+* Common:       TCP 22 (ssh)
+* IPSec / L2TP: UDP 500, 4500, 1701
+* PPTP:         TCP 1723
+* OpenVPN:      As per installation
+
 ## References:
 IPSec / L2TP:  https://github.com/hwdsl2/setup-ipsec-vpn
 
