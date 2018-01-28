@@ -26,6 +26,7 @@ PPTP: TBD
 OpenVPN: TBD
 
 **Trouble Shooting**
+
 Windows 10 - L2TP over IPSec:
 
 If it fails, you may need to change windows firewall settings. Please refer to this article.
