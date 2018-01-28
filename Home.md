@@ -18,8 +18,16 @@ Prerequisites: VPN applications have not been installed on the server.
 * PPTP:         TCP 1723
 * OpenVPN:      As per installation
 
-## VPN Client Settings
-Windows 10 - L2TP over IPSec
+## VPN Client Configuration
+IPSec / L2TP: Refer to [here](https://github.com/hwdsl2/setup-ipsec-vpn#next-steps)
+
+PPTP: TBD
+
+OpenVPN: TBD
+
+**Trouble Shooting**
+Windows 10 - L2TP over IPSec:
+
 If it fails, you may need to change windows firewall settings. Please refer to this article.
 https://www.magnumvpn.com/setup-windows-10-firewall-l2tp.html
 
