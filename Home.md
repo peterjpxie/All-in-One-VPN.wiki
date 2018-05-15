@@ -19,7 +19,7 @@ Prerequisites: VPN applications have not been installed on the server.
 * OpenVPN:      As per installation
 
 ## VPN Client Configuration
-PPTP / IPSec / L2TP: Please refer to [www.petersvpn.com](www.petersvpn.com)
+PPTP / IPSec / L2TP: Please refer to www.petersvpn.com.
 
 OpenVPN: TBD
 
