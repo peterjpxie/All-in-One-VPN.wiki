@@ -17,7 +17,7 @@ Prerequisites: VPN applications have not been installed on the server.
 * IPSec / L2TP: UDP 500, 4500, 1701
 * PPTP:         TCP 1723
 * OpenVPN:      As per installation
-* PPTP:         TCP 8888
+* Tinyproxy:    TCP 1979
 
 ## VPN Client Configuration
 PPTP / IPSec / L2TP: Please refer to www3.petersvpn.com.
