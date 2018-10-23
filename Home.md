@@ -1,6 +1,8 @@
 # All-in-One-VPN
 One script to install all VPN applications: PPTP, IPSec, L2TP and OpenVPN.
 
+And re-allocate server IP and change DNS mapping automatically by AWS python API.
+
 Tested with Ubuntu 16.04 LTS on below clouds:
 
 AWS EC2, AWS Lightsail, DigitalOcean
