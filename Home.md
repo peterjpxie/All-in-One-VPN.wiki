@@ -7,14 +7,14 @@ Tested with Ubuntu 16.04 LTS on below clouds:
 
 AWS EC2, AWS Lightsail, DigitalOcean
 
-## Installation - VPN services
+## Install - VPN services
 Prerequisites: VPN applications have not been installed on the server.
 
 1. Download scripts folder to your server.
 2. Switch to root user and cd to scripts folder.
 3. sh ./installVpnAllIn1.sh
 
-## Installation - AWS VPS robot
+## Install - AWS VPS robot
 If you need to re-allocate server IP and change DNS mapping automatically by AWS python API (Using AWS lightsail and Route 53 services), follow below steps.
 
 1. Download aws_vps_robot folder to your server.
@@ -47,6 +47,9 @@ IPSec / L2TP:  https://github.com/hwdsl2/setup-ipsec-vpn
 PPTP: https://github.com/viljoviitanen/setup-simple-pptp-vpn
 
 OpenVPN: https://github.com/Nyr/openvpn-install
+
+## Uninstall - VPN services
+Refer to scripts/readme_uninstall.txt
 
 ## License
 
