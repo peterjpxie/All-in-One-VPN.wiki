@@ -30,7 +30,7 @@ If you need to re-allocate server IP and change DNS mapping automatically by AWS
 * Tinyproxy:    TCP 1979
 
 ## VPN Client Configuration
-PPTP / IPSec / L2TP: Please refer to http://www.petersvpn.com.
+PPTP / IPSec / L2TP: Please refer to https://pxie.info/static/index_vpn.html.
 
 OpenVPN: TBD
 
