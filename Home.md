@@ -38,11 +38,14 @@ If you need to re-allocate server IP and change DNS mapping automatically by AWS
 3. python3 changeStaticIP.py
 
 ## Firewall Settings
-* Common:       TCP 22 (ssh)
-* IPSec / L2TP: UDP 500, 4500, 1701
-* PPTP:         TCP 1723
-* OpenVPN:      As per installation
-* Tinyproxy:    TCP 1979
+* IPSec / L2TP / IKEv2: UDP 500, 4500, 1701
+* PPTP:                 TCP 1723
+* OpenVPN:              As per installation
+* Tinyproxy:            TCP 1979
+
+### iptables settings
+* IPSec / L2TP / IKEv2: managed in /etc/iptables.rules and rules.v4, which are removed during uninstall.
+* Others:               managed in /etc/rc.local
 
 ## VPN Client Configuration
 PPTP: https://sanpingshui.com/static/index_vpn.html
