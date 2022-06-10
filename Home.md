@@ -14,6 +14,21 @@ Prerequisites: VPN applications have not been installed on the server.
 2. Switch to root user and cd to scripts folder.
 3. sh ./installVpnAllIn1.sh
 
+**Sample IKEv2 setup output:**
+```
+IKEv2 setup successful. Details for IKEv2 mode:
+
+VPN server address: sanpingshui.com
+VPN client name: peter
+
+Client configuration is available at:
+/root/peter.p12 (for Windows & Linux)
+/root/peter.sswan (for Android)
+/root/peter.mobileconfig (for iOS & macOS)
+
+Next steps: Configure IKEv2 clients. See:
+https://vpnsetup.net/ikev2
+```
 ## Install - AWS VPS robot
 If you need to re-allocate server IP and change DNS mapping automatically by AWS python API (Using AWS lightsail and Route 53 services), follow below steps.
 
@@ -30,7 +45,9 @@ If you need to re-allocate server IP and change DNS mapping automatically by AWS
 * Tinyproxy:    TCP 1979
 
 ## VPN Client Configuration
-PPTP / IPSec / L2TP: Please refer to https://pxie.info/static/index_vpn.html.
+PPTP: https://sanpingshui.com/static/index_vpn.html
+
+IPSec / L2TP / IKEv2: https://github.com/hwdsl2/setup-ipsec-vpn or https://sanpingshui.com/static/index_vpn.html.
 
 OpenVPN: TBD
 
