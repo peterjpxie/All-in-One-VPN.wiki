@@ -47,7 +47,7 @@ IPSEC / L2TP / IKEv2 (libreswan): Use [https://github.com/hwdsl2/setup-ipsec-vpn
 ## Uninstall - VPN services
 Refer to scripts/readme_uninstall.txt
 
-## References:
+## References
 IPSec / L2TP:  https://github.com/hwdsl2/setup-ipsec-vpn
 
 PPTP: https://github.com/viljoviitanen/setup-simple-pptp-vpn
