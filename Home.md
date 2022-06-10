@@ -67,6 +67,14 @@ IPSEC / L2TP / IKEv2 (libreswan): Use [https://github.com/hwdsl2/setup-ipsec-vpn
 ## Uninstall - VPN services
 Refer to scripts/readme_uninstall.txt
 
+## User Management
+* PPTP / IPSec / L2TP: run ./manageuser.sh.
+* IKEv2: Use helper script (installed to /usr/bin/), check `ikev2.sh -h` for usage, e.g. list profile: `ikev2.sh --listclients`.
+
+  Check [here](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#update-ikev2-helper-script) for more details.
+* OpenVPN: To create VPN client profiles, run ./openvpn/openvpn-install.sh.
+
+
 ## References
 IPSec / L2TP / IKEv2:  https://github.com/hwdsl2/setup-ipsec-vpn
 
