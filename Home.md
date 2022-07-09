@@ -48,9 +48,9 @@ If you need to re-allocate server IP and change DNS mapping automatically by AWS
 * Others:               managed in /etc/rc.local
 
 ## VPN Client Configuration
-PPTP: https://sanpingshui.com/static/index_vpn.html
+IKEv2 (Recommended) / IPSec / L2TP: https://github.com/hwdsl2/setup-ipsec-vpn or https://sanpingshui.com/static/index_vpn.html.
 
-IPSec / L2TP / IKEv2: https://github.com/hwdsl2/setup-ipsec-vpn or https://sanpingshui.com/static/index_vpn.html.
+PPTP: https://sanpingshui.com/static/index_vpn.html
 
 OpenVPN: TBD
 
