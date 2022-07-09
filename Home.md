@@ -75,7 +75,7 @@ Refer to scripts/readme_uninstall.txt
 * OpenVPN: To create VPN client profiles, run ./openvpn/openvpn-install.sh.
 
 
-## References
+## Credits / References
 IPSec / L2TP / IKEv2:  https://github.com/hwdsl2/setup-ipsec-vpn
 
 PPTP: https://github.com/viljoviitanen/setup-simple-pptp-vpn
