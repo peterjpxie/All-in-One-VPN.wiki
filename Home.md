@@ -58,8 +58,20 @@ OpenVPN: TBD
 
 Windows 10 - L2TP over IPSec:
 
-If it fails, you may need to change windows firewall settings. Please refer to this article.
+If it fails, you may need to change Windows firewall settings. Please refer to this article.
 https://www.magnumvpn.com/setup-windows-10-firewall-l2tp.html
+
+## Restart services
+PPTP:
+```
+service pptpd restart
+```
+
+IPSec, L2TP:
+```
+service ipsec restart
+service xl2tpd restart
+```
 
 ## Upgrade - VPN services
 IPSEC / L2TP / IKEv2 (libreswan): Use [https://github.com/hwdsl2/setup-ipsec-vpn/tree/master/extras/vpnupgrade_ubuntu.sh](https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/extras/vpnupgrade_ubuntu.sh)
