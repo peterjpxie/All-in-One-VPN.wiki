@@ -11,7 +11,7 @@ AWS EC2, AWS Lightsail, DigitalOcean
 Prerequisites: VPN applications have not been installed on the server.
 
 1. Download scripts folder to your server.
-2. Switch to root user and cd to scripts folder.
+2. Switch to root user (sudo su) and cd to scripts folder.
 3. sh ./installVpnAllIn1.sh
 
 **Sample IKEv2 setup output:**
