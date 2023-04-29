@@ -47,7 +47,7 @@ If you need to re-allocate server IP and change DNS mapping automatically by AWS
 * IPSec / L2TP / IKEv2: Saved in `/etc/iptables.rules` and restored on bootup using script `/etc/network/if-pre-up.d/iptablesload`. 
 
 Note: Neither `iptables-persistent` nor `netfilter-persistent` is used to manage persistent iptables in this case.
-* Others:               managed directly in /etc/rc.local
+* Others:               Managed directly in /etc/rc.local for simplicity.
 
 ## VPN Client Configuration
 IKEv2 (Recommended) / IPSec / L2TP: https://github.com/hwdsl2/setup-ipsec-vpn or https://sanpingshui.com/static/index_vpn.html.
