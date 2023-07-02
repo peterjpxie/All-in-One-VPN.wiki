@@ -22,7 +22,7 @@ VPN server address: sanpingshui.com
 VPN client name: peter
 
 Client configuration is available at:
-/root/peter.p12 (for Windows & Linux)
+/root/peter.p12 (for Windows & Linux, and Android 11+)
 /root/peter.sswan (for Android)
 /root/peter.mobileconfig (for iOS & macOS)
 
