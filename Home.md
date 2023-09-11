@@ -33,7 +33,11 @@ https://vpnsetup.net/ikev2
 If you need to re-allocate server IP and change DNS mapping automatically by AWS python API (Using AWS lightsail and Route 53 services), follow below steps.
 
 1. Download aws_vps_robot folder to your server.
-2. Follow python_pkg_install_note.txt to install prerequisites: python3, virtualenv, aws cli, boto3, numpy.
+2. Install python packages
+```
+pip3 install -r requirements.txt
+pip3 install -r requirements_manual.txt
+```
 2. Switch to root user and cd to aws_vps_robot/pybot folder to run it now, or schedule it on crontab.
 3. python3 changeStaticIP.py
 
